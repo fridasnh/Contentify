@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-pixel: "Pixelify Sans", "Plus Jakarta Sans", monospace;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-navy-900: #1E285C;
+  --color-navy-800: #28357A;
+  --color-navy-700: #364596;
+  --color-pink-canvas: #FDF5F9;
+  --color-pink-pastel: #FCE4F0;
+  --color-pink-soft: #F9D2E6;
+  --color-pink-accent: #EB7AB7;
+  --color-pink-bright: #E468AD;
+  --color-blue-pastel: #6CA6E8;
+  --color-lavender-soft: #E9E2FA;
+  --color-lavender-accent: #9E93D8;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #FDF5F9;
+    color: #1E285C;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+.contentify-gradient {
+  background:
+    radial-gradient(circle at 85% 12%, rgba(188, 212, 255, 0.55) 0%, rgba(188, 212, 255, 0) 45%),
+    radial-gradient(circle at 12% 24%, rgba(251, 207, 232, 0.65) 0%, rgba(251, 207, 232, 0) 48%),
+    linear-gradient(180deg, #FDE8F3 0%, #FDF5F9 45%, #FBF7FA 100%);
+}
+
+.contentify-card {
+  background-color: #FFFFFF;
+  border: 1px solid rgba(244, 184, 216, 0.45);
+  box-shadow: 0 8px 28px -8px rgba(40, 53, 122, 0.08);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

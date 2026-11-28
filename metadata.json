@@ -1,0 +1,6 @@
+{
+  "name": "CONTENTIFY",
+  "description": "Smart Content Strategy Assistant — Asisten perencanaan strategi konten media sosial berdasarkan segmentasi audiens.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
